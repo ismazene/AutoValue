@@ -1,4 +1,4 @@
-# AutoValue
+﻿# AutoValue
 
 Plataforma web de compraventa de vehículos con **índice de oportunidad**: una puntuación de 0 a 100 que indica si el precio de un anuncio es adecuado comparándolo con vehículos equivalentes (precio, kilometraje, antigüedad y equipamiento).
 
@@ -26,6 +26,7 @@ Comprador, vendedor particular, concesionario (con empleados) y administrador, c
 | [Análisis y especificación inicial](docs/02_Analisis_Especificacion_Inicial.pdf) | Objetivos, casos de uso, diagrama de clases, reglas de negocio y endpoints de la API |
 | [Estructura y tecnologías](docs/03_Estructura_Tecnologias.pdf) | Arquitectura, stack, capas y MVC, estructura de carpetas, seguridad y despliegue |
 | [Mockups](docs/04_Mockups.pdf) | Diseño de pantallas y relaciones entre ellas |
+| [Planificación](docs/05_Planificacion.pdf) ([GanttProject](docs/05_Planificacion.gan)) | Diagrama de Gantt, temporización de tareas y previsión de inicio y fin |
 
 ## Estado
 
